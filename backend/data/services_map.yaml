@@ -1,0 +1,15 @@
+- pain: conformidade/AVCB
+  service: SPDA/AVCB + plano de adequação sem-parada
+  tags: [segurança, fiscalização, bombeiros]
+
+- pain: parada de produção
+  service: Laudos com matriz de criticidade + cronograma sem-parada
+  tags: [operação, produtividade]
+
+- pain: máquinas sem NR-12
+  service: Projeto de adequação NR-12 + ART + treinamento
+  tags: [segurança, máquinas]
+
+- pain: trabalho em altura
+  service: NR-35 + linha de vida + inspeção periódica
+  tags: [altura, EPI, linha-de-vida]
